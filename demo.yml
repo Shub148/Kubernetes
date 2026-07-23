@@ -1,0 +1,20 @@
+key: value
+Author: Shubham  #so this is key value pair
+
+skills:
+  - Linux
+  - Shell Scripting
+  - Docker
+  - jenkins
+  - AWS
+
+#This is a single key skills and contins multiple value
+
+
+  info:
+    name: Shubham Yadav
+    age: 21
+    work: do nothing
+    source of income: Papa Aur Mummy ke paise par aish
+
+#So this is object one key include another key inside them or multiple key is present inside  a single key so it is known as object
